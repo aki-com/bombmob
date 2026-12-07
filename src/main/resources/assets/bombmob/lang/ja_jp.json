@@ -1,0 +1,12 @@
+{
+  "itemGroup.bombmob": "bombmobMOD",
+  "item.bombmob.bomb_mirror": "bomb鏡",
+  "item.bombmob.bomb_ball": "bomb玉",
+  "item.bombmob.bomb_tnt_spawn_egg": "ボムTNTのスポーンエッグ",
+  "entity.bombmob.bomb_tnt": "ボムTNT",
+  "block.bombmob.bomb_seal": "爆発封印ブロック",
+  "block.bombmob.bomb_mirror_block": "bomb鏡",
+  "item.bombmob.blast_potion": "爆風のポーション",
+  "item.bombmob.blast_arrow": "爆風の矢",
+  "hud.bombmob.power": "bomb力: %s / 100"
+}
